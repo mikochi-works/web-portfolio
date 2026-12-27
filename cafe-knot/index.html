@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café KNOT | スペシャルティコーヒーと焼き菓子の隠れ家カフェ</title>
+  <meta name="description" content="自家焙煎のスペシャルティコーヒーと季節の焼き菓子を味わう隠れ家カフェ Café KNOT（カフェ ノット）。静かな時間と心地よい香りをお届けします。" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Café KNOT トップへ">
+        <span class="brand__name">Café KNOT</span>
+        <span class="brand__dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="メインナビゲーション">
+        <a href="#concept" class="nav-desktop__link">Concept</a>
+        <a href="#menu" class="nav-desktop__link">Menu</a>
+        <a href="#space" class="nav-desktop__link">Space &amp; News</a>
+        <a href="#access" class="nav-desktop__link">Access</a>
+        <a href="#access" class="nav-desktop__cta">店舗案内・アクセス</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="nav-mobile" id="mobile-nav" aria-label="スマホ用ナビゲーション">
+    <a href="#concept" class="nav-mobile__link">Concept<span>こだわり</span></a>
+    <a href="#menu" class="nav-mobile__link">Menu<span>メニュー</span></a>
+    <a href="#space" class="nav-mobile__link">Space &amp; News<span>店内とお知らせ</span></a>
+    <a href="#access" class="nav-mobile__link">Access<span>アクセス・営業時間</span></a>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__bg">
+        <img
+          src="images/hero-cafe.jpg"
+          alt="ピーコックブルーのカップに注がれたラテと木製テーブル"
+          class="hero__img"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <span class="hero__badge">Specialty Coffee &amp; Baked Sweets</span>
+        <h1 class="hero__title">
+          深い香りと、静かな青。<br />
+          日常をほどく一杯を。
+        </h1>
+        <p class="hero__subtitle">
+          少量ずつ丁寧に自家焙煎したスペシャルティコーヒーと、毎朝焼き上げる香ばしい焼き菓子。
+          木のぬくもりと落ち着いた青に包まれた、小さな隠れ家カフェです。
+        </p>
+
+        <div class="hero__actions">
+          <a href="#menu" class="btn btn--primary">メニューを見る</a>
+          <a href="#access" class="btn btn--outline">営業時間・アクセス</a>
+        </div>
+
+        <div class="hero__info-bar">
+          <div class="hero__info-item"><strong>OPEN</strong> 9:00 – 19:00（L.O. 18:30）</div>
+          <div class="hero__info-item"><strong>CLOSE</strong> 毎週火曜・第3水曜</div>
+          <div class="hero__info-item"><strong>ACCESS</strong> 自由が丘駅 南口より徒歩5分</div>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>SCROLL</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- Concept -->
+    <section class="section" id="concept">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Concept</span>
+          <h2 class="section-title">ひと息つく時間を、丁寧に結ぶ。</h2>
+        </div>
+
+        <div class="concept-grid">
+          <div class="concept-media reveal">
+            <div class="concept-media__frame">
+              <img
+                src="images/coffee-drip.jpg"
+                alt="ハンドドリップで丁寧に淹れるスペシャルティコーヒー"
+                loading="lazy"
+              />
+            </div>
+            <div class="concept-media__accent">
+              <span class="concept-media__accent-num">Small Batch</span>
+              <span class="concept-media__accent-label">店内小型焙煎機で毎朝ロースト</span>
+            </div>
+          </div>
+
+          <div class="concept-body reveal">
+            <h3 class="concept-body__heading">
+              豆の個性を引き出す焙煎と、<br />
+              コーヒーに寄り添う焼き菓子。
+            </h3>
+            <p class="concept-body__text">
+              店名の「KNOT（結び目）」には、忙しい毎日の中でほっと肩の力を抜き、
+              人と時間、香りと記憶がやわらかく結びつく場所でありたいという想いを込めました。
+            </p>
+            <p class="concept-body__text">
+              シングルオリジンの豆を中心に、浅煎りから中深煎りまで常時6種類をご用意。
+              ご注文をいただいてから一杯ずつハンドドリップで抽出し、焼きたてのカヌレや季節のタルトと一緒にお届けします。
+            </p>
+
+            <div class="concept-points">
+              <div class="concept-point">
+                <div class="concept-point__num">01</div>
+                <div class="concept-point__title">自家焙煎の豆</div>
+              </div>
+              <div class="concept-point">
+                <div class="concept-point__num">02</div>
+                <div class="concept-point__title">毎朝焼くお菓子</div>
+              </div>
+              <div class="concept-point">
+                <div class="concept-point__num">03</div>
+                <div class="concept-point__title">Wi-Fi・電源完備</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section section--alt" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Menu</span>
+          <h2 class="section-title">コーヒーと焼き菓子</h2>
+          <p class="section-lead">
+            その日の気分に合わせて選べるハンドドリップと、コーヒーの風味を引き立てる自家製スイーツをご用意しています。
+          </p>
+        </div>
+
+        <div class="menu-tabs reveal" role="tablist" aria-label="メニューカテゴリ">
+          <button
+            type="button"
+            class="menu-tab is-active"
+            role="tab"
+            aria-selected="true"
+            data-target="panel-coffee"
+          >
+            Coffee &amp; Drink
+          </button>
+          <button
+            type="button"
+            class="menu-tab"
+            role="tab"
+            aria-selected="false"
+            data-target="panel-sweets"
+          >
+            Baked Sweets
+          </button>
+          <button
+            type="button"
+            class="menu-tab"
+            role="tab"
+            aria-selected="false"
+            data-target="panel-seasonal"
+          >
+            Seasonal
+          </button>
+        </div>
+
+        <!-- Coffee Panel -->
+        <div class="menu-panel is-active" id="panel-coffee" role="tabpanel">
+          <div class="menu-layout">
+            <article class="menu-feature-card">
+              <img
+                src="images/coffee-drip.jpg"
+                alt="KNOTオリジナルブレンドのハンドドリップ"
+                class="menu-feature-card__img"
+                loading="lazy"
+              />
+              <div class="menu-feature-card__body">
+                <span class="menu-tag">SIGNATURE</span>
+                <h3 class="menu-feature-card__title">KNOT オリジナルブレンド</h3>
+                <p class="menu-feature-card__desc">
+                  カカオのような深いコクと、後味に残るほのかな柑橘の余韻。焼き菓子との相性を追求した中深煎りの看板ブレンドです。
+                </p>
+              </div>
+            </article>
+
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">KNOT ブレンド（Hot / Ice）</h4>
+                  <span class="menu-item__price">¥580</span>
+                </div>
+                <p class="menu-item__desc">ナッツとビターチョコのようなまろやかな甘み。初めての方にもおすすめの一杯。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">シングルオリジン・ハンドドリップ</h4>
+                  <span class="menu-item__price">¥650</span>
+                </div>
+                <p class="menu-item__desc">エチオピア・コロンビアなど、季節ごとに入れ替わる産地別の豆からお選びいただけます。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">カフェラテ（Hot / Ice）</h4>
+                  <span class="menu-item__price">¥620</span>
+                </div>
+                <p class="menu-item__desc">きめ細かなスチームミルクと濃厚なエスプレッソ。オーツミルク変更（+¥80）も承ります。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">自家製クラフトチャイ</h4>
+                  <span class="menu-item__price">¥640</span>
+                </div>
+                <p class="menu-item__desc">カルダモンやシナモンなど5種のスパイスをじっくり煮出した、香り豊かなミルクティー。</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Sweets Panel -->
+        <div class="menu-panel" id="panel-sweets" role="tabpanel">
+          <div class="menu-layout">
+            <article class="menu-feature-card">
+              <img
+                src="images/baked-sweets.jpg"
+                alt="ピーコックブルーのお皿に盛り付けられたカヌレとタルト"
+                class="menu-feature-card__img"
+                loading="lazy"
+              />
+              <div class="menu-feature-card__body">
+                <span class="menu-tag">POPULAR</span>
+                <h3 class="menu-feature-card__title">毎朝焼き上げる自家製カヌレ</h3>
+                <p class="menu-feature-card__desc">
+                  外はカリッと香ばしく、中はラム酒とバニラビーンズが香るもっちり食感。午前中の焼き上がりが特におすすめです。
+                </p>
+              </div>
+            </article>
+
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">発酵バターのクラシックカヌレ</h4>
+                  <span class="menu-item__price">¥380</span>
+                </div>
+                <p class="menu-item__desc">銅型でじっくり焼き上げた、香ばしいカラメルと芳醇なバニラの定番スイーツ。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">無花果とアーモンドの焼きタルト</h4>
+                  <span class="menu-item__price">¥620</span>
+                </div>
+                <p class="menu-item__desc">サクサクのタルト生地に、しっとりしたダマンドと完熟いちじくを重ねました。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">濃厚バスクチーズケーキ</h4>
+                  <span class="menu-item__price">¥650</span>
+                </div>
+                <p class="menu-item__desc">表面のほろ苦い焦げ目と、とろける口どけ。深煎りコーヒーと抜群の相性です。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">焼き菓子とコーヒーのペアリングセット</h4>
+                  <span class="menu-item__price">¥980</span>
+                </div>
+                <p class="menu-item__desc">お好みの焼き菓子1品とドリンクのお得なセット（14:00までご注文いただけます）。</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Seasonal Panel -->
+        <div class="menu-panel" id="panel-seasonal" role="tabpanel">
+          <div class="menu-layout">
+            <article class="menu-feature-card">
+              <img
+                src="images/hero-cafe.jpg"
+                alt="季節限定の特製ラテ"
+                class="menu-feature-card__img"
+                loading="lazy"
+              />
+              <div class="menu-feature-card__body">
+                <span class="menu-tag">LIMITED</span>
+                <h3 class="menu-feature-card__title">季節限定フェア開催中</h3>
+                <p class="menu-feature-card__desc">
+                  旬の果実やスパイスを使った期間限定ドリンク＆スイーツ。テイクアウト用のドリップバッグもご用意しています。
+                </p>
+              </div>
+            </article>
+
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">オレンジピール香るモカラテ</h4>
+                  <span class="menu-item__price">¥680</span>
+                </div>
+                <p class="menu-item__desc">クーベルチュールチョコの甘みと自家製オレンジシロップが溶け合う大人な一杯。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">アールグレイと洋梨のクランブルケーキ</h4>
+                  <span class="menu-item__price">¥640</span>
+                </div>
+                <p class="menu-item__desc">茶葉の香りとジューシーな洋梨を焼き込んだ、優しい甘さの季節限定ケーキ。</p>
+              </li>
+              <li class="menu-item">
+                <div class="menu-item__top">
+                  <h4 class="menu-item__name">自家焙煎コーヒー豆（150g）</h4>
+                  <span class="menu-item__price">¥1,350〜</span>
+                </div>
+                <p class="menu-item__desc">ご自宅用やギフトにも。抽出器具に合わせてその場で粉にお挽きいたします。</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="menu-note">※表示価格はすべて税込です。テイクアウトも承っております。</p>
+      </div>
+    </section>
+
+    <!-- Space & News -->
+    <section class="section" id="space">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Space &amp; News</span>
+          <h2 class="section-title">店内の雰囲気とお知らせ</h2>
+        </div>
+
+        <div class="space-grid">
+          <div class="space-card reveal">
+            <img
+              src="images/interior-space.jpg"
+              alt="木製テーブルとピーコックブルーの壁が調和する落ち着いたカフェ店内"
+              loading="lazy"
+            />
+            <div class="space-card__caption">
+              <h3>木のぬくもりと、深いピーコックブルーの空間</h3>
+              <p>おひとりでの読書や作業にも心地よいカウンター席と、ゆったり語らえるテーブル席（全18席）をご用意しています。</p>
+            </div>
+          </div>
+
+          <aside class="news-box reveal" aria-label="お知らせ">
+            <div>
+              <h3 class="news-box__title">NEWS</h3>
+              <ul class="news-list">
+                <li class="news-item">
+                  <div class="news-item__meta">
+                    <time class="news-item__date" datetime="2026-12-20">2026.12.20</time>
+                    <span class="news-item__cat">季節限定</span>
+                  </div>
+                  <p class="news-item__text">冬限定の「オレンジピール香るモカラテ」とギフト用ドリップバッグの販売を開始しました。</p>
+                </li>
+                <li class="news-item">
+                  <div class="news-item__meta">
+                    <time class="news-item__date" datetime="2026-12-10">2026.12.10</time>
+                    <span class="news-item__cat">営業時間</span>
+                  </div>
+                  <p class="news-item__text">年末年始は12月31日〜1月3日までお休みをいただきます。新年は1月4日 9:00より営業いたします。</p>
+                </li>
+                <li class="news-item">
+                  <div class="news-item__meta">
+                    <time class="news-item__date" datetime="2026-11-28">2026.11.28</time>
+                    <span class="news-item__cat">イベント</span>
+                  </div>
+                  <p class="news-item__text">毎月第2土曜の朝に「はじめてのハンドドリップ体験会」を開催しています（予約制）。</p>
+                </li>
+              </ul>
+            </div>
+
+            <div style="margin-top: 24px;">
+              <a href="#access" class="btn btn--outline-dark" style="width: 100%;">お問い合わせ・SNSを見る</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Access & Info -->
+    <section class="section section--alt" id="access">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Access &amp; Info</span>
+          <h2 class="section-title">店舗情報・アクセス</h2>
+        </div>
+
+        <div class="access-grid">
+          <div class="access-card reveal">
+            <dl class="access-list">
+              <div class="access-row">
+                <dt>店名</dt>
+                <dd>Café KNOT（カフェ ノット）</dd>
+              </div>
+              <div class="access-row">
+                <dt>住所</dt>
+                <dd>〒152-0035 東京都目黒区自由が丘 2-14-8 ノットビル 1F（※架空住所）</dd>
+              </div>
+              <div class="access-row">
+                <dt>アクセス</dt>
+                <dd>東急東横線・大井町線「自由が丘駅」南口より徒歩5分</dd>
+              </div>
+              <div class="access-row">
+                <dt>営業時間</dt>
+                <dd>9:00 – 19:00（ラストオーダー 18:30）</dd>
+              </div>
+              <div class="access-row">
+                <dt>定休日</dt>
+                <dd>毎週火曜日・第3水曜日</dd>
+              </div>
+              <div class="access-row">
+                <dt>設備・決済</dt>
+                <dd>全席禁煙 / 無料Wi-Fi・一部電源席あり / キャッシュレス決済対応</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="map-card reveal">
+            <div>
+              <p class="map-card__eyebrow">Visit Us</p>
+              <h3 class="map-card__title">路地裏の、青いドアが目印です。</h3>
+              <p class="map-card__text">
+                大通りから一本入った静かな通り沿いにございます。お散歩の途中や、お仕事の合間にふらりとお立ち寄りください。
+              </p>
+              <div class="map-pin-box">
+                <p><strong>Café KNOT（カフェ ノット）</strong></p>
+                <p>自由が丘駅 南口 → マリ・クレール通りを直進 → 2本目を左折してすぐ</p>
+              </div>
+            </div>
+
+            <div class="hero__actions">
+              <a href="#top" class="btn btn--primary" onclick="alert('※デモサイトのため、実際のGoogleマップ連携は本番公開時に設定します。'); return false;">Googleマップで開く</a>
+              <a href="#top" class="btn btn--outline" onclick="alert('※デモサイトのため、Instagramアカウント連携は本番公開時に設定します。'); return false;">Instagram</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <div class="footer__brand">Café KNOT</div>
+          <p class="footer__tagline">Specialty Coffee &amp; Baked Sweets — Jiyugaoka</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="フッターナビゲーション">
+          <a href="#concept">Concept</a>
+          <a href="#menu">Menu</a>
+          <a href="#space">Space &amp; News</a>
+          <a href="#access">Access</a>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 2026 Café KNOT. All Rights Reserved.</p>
+        <p>※本サイトはWeb制作ポートフォリオ用の架空店舗デモサイトです。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
