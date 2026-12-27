@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salon ÉCLAT | 大人女性のための完全個室プライベート美容サロン</title>
+  <meta name="description" content="ネイル・アイラッシュ・フェイシャルを完全個室で。ネイビーと大人ピンクの上質な空間で、指先と目元に凛とした華やぎをお届けする Salon ÉCLAT（サロン エクラ）。" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Salon ÉCLAT トップへ">
+        <span class="brand__name">Salon ÉCLAT</span>
+        <span class="brand__sub">Private Beauty</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="メインナビゲーション">
+        <a href="#concept" class="nav-desktop__link">Concept</a>
+        <a href="#menu" class="nav-desktop__link">Menu</a>
+        <a href="#reserve" class="nav-desktop__link">Access</a>
+        <a href="#reserve" class="nav-desktop__cta">Web予約する</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+        <span class="menu-toggle__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <nav class="nav-mobile" id="mobile-nav" aria-label="スマホ用ナビゲーション">
+    <a href="#concept" class="nav-mobile__link">Concept<span>サロンのこだわり</span></a>
+    <a href="#menu" class="nav-mobile__link">Menu<span>メニュー・料金</span></a>
+    <a href="#reserve" class="nav-mobile__link">Reserve<span>ご予約・アクセス</span></a>
+    <a href="#reserve" class="btn btn--pink">初回クーポンで予約する</a>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__bg">
+        <img
+          src="images/hero-salon.jpg"
+          alt="ネイビーの壁と淡いピンクのチェアが調和する完全個室美容サロン"
+          class="hero__bg-img"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <span class="hero__badge">Private Nail ・ Eyelash ・ Facial</span>
+        <h1 class="hero__title">
+          指先と目元に、<br />
+          凛とした華やぎを。
+        </h1>
+        <p class="hero__lead">
+          落ち着いたネイビーとやわらかなピンクに包まれた、完全個室のプライベート美容サロン。
+          丁寧なカウンセリングと自爪・まつ毛に優しい施術で、毎日が少し誇らしくなる美しさを叶えます。
+        </p>
+
+        <div class="hero__actions">
+          <a href="#reserve" class="btn btn--pink">初回限定 20%OFF で予約する →</a>
+          <a href="#menu" class="btn btn--outline-light">メニュー・料金を見る</a>
+        </div>
+
+        <div class="hero__meta">
+          <div><strong>OPEN</strong> 10:00 – 21:00（最終受付 19:30）</div>
+          <div><strong>ACCESS</strong> 恵比寿駅 西口より徒歩4分</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Concept -->
+    <section class="section" id="concept">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Concept</span>
+          <h2 class="section-title">大人女性のための、静かなご褒美時間</h2>
+        </div>
+
+        <div class="concept-grid">
+          <div class="concept-photo">
+            <div class="concept-photo__frame">
+              <img
+                src="images/nail-care.jpg"
+                alt="上品なシアーピンクのジェルネイルと丁寧なハンドケア"
+                loading="lazy"
+              />
+            </div>
+            <div class="concept-photo__tag">全室・完全個室 / リクライニング完備</div>
+          </div>
+
+          <div>
+            <h3 class="concept-body__title">
+              周りを気にせずくつろげる、<br />
+              オーダーメイドの美しさ。
+            </h3>
+            <p class="concept-body__text">
+              Salon ÉCLAT（サロン エクラ）は、お仕事や家事で忙しい大人女性が「素の自分」に戻って羽を伸ばせる完全予約制サロンです。
+            </p>
+            <p class="concept-body__text">
+              お肌の色味やライフスタイルに寄り添い、肌なじみの良いシアーカラーからトレンドデザイン、まつ毛パーマやツヤ肌フェイシャルまでトータルでご提案いたします。
+            </p>
+
+            <div class="concept-pillars">
+              <div class="pillar">
+                <div class="pillar__num">01</div>
+                <div class="pillar__label">完全個室空間</div>
+              </div>
+              <div class="pillar">
+                <div class="pillar__num">02</div>
+                <div class="pillar__label">自爪に優しい施術</div>
+              </div>
+              <div class="pillar">
+                <div class="pillar__num">03</div>
+                <div class="pillar__label">夜21時まで営業</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section section--tint" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Menu &amp; Price</span>
+          <h2 class="section-title">メニュー・料金のご案内</h2>
+          <p class="section-lead">すべてのメニューに丁寧なカウンセリングとアフターケアが含まれています。</p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="施術カテゴリ">
+          <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" data-target="panel-nail">
+            Nail（ネイル）
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-target="panel-eyelash">
+            Eyelash（まつ毛・眉）
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-target="panel-facial">
+            Facial（フェイシャル）
+          </button>
+        </div>
+
+        <!-- Nail -->
+        <div class="menu-panel is-active" id="panel-nail" role="tabpanel">
+          <div class="menu-cards">
+            <article class="menu-card menu-card--featured">
+              <span class="menu-card__badge">一番人気</span>
+              <div class="menu-card__head">
+                <h3 class="menu-card__name">美フォルム・ワンカラー / グラデーション</h3>
+                <span class="menu-card__price">¥7,700</span>
+              </div>
+              <div class="menu-card__meta">施術時間：約75分 / パラジェル変更無料</div>
+              <p class="menu-card__desc">肌をワントーン明るく見せるシアーピンクやベージュなど120色以上から選べます。</p>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__head">
+                <h3 class="menu-card__name">季節のニュアンス定額コース</h3>
+                <span class="menu-card__price">¥9,350</span>
+              </div>
+              <div class="menu-card__meta">施術時間：約90分 / カラー変更OK</div>
+              <p class="menu-card__desc">オフィスにも馴染む上品なラメ・マグネット・ニュアンスデザインを毎月更新しています。</p>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__head">
+                <h3 class="menu-card__name">オーダーメイド持ち込みデザイン</h3>
+                <span class="menu-card__price">¥11,000</span>
+              </div>
+              <div class="menu-card__meta">施術時間：約120分</div>
+              <p class="menu-card__desc">ブライダルやイベントにも。ご希望のイメージ写真に合わせて丁寧に仕上げます。</p>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__head">
+                <h3 class="menu-card__name">自爪育成・極上ハンドケアコース</h3>
+                <span class="menu-card__price">¥5,500</span>
+              </div>
+              <div class="menu-card__meta">施術時間：約50分</div>
+              <p class="menu-card__desc">甘皮ケア・爪磨き・高保湿パックで、ジェルができない方でも艶やかな指先へ。</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Eyelash -->
+        <div class="menu-panel" id="panel-eyelash" role="tabpanel">
+          <div class="menu-cards">
+            <article class="menu-card menu-card--featured">
+              <span class="menu-card__badge">おすすめ</span>
+              <div class="menu-card__head">
+                <h3 class="menu-card__name">次世代まつ毛パーマ（パリジェンヌ）</h3>
+                <span class="menu-card__price">¥6,600</span>
+              </div>
+              <div class="menu-card__meta">施術時間：約60分 / ケラチントリートメント付</div>
+              <p class="menu-card__desc">根元から自然に立ち上げ、朝のメイク時間をぐっと短縮。目元に上品な光を宿します。</p>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__head">
+                <h3 class="menu-card__name">美眉アイブロウワックス＋間引き</h3>
+                <span class="menu-card__price">¥5,800</span>
+              </div>
+              <div class="menu-card__meta">施術時間：約50分 / メイク仕上げ込</div>
+              <p class="menu-card__desc">骨格診断をもとに黄金比をデザイン。垢抜けたやわらかな印象の眉へ整えます。</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Facial -->
+        <div class="menu-panel" id="panel-facial" role="tabpanel">
+          <div class="menu-cards">
+            <article class="menu-card menu-card--featured">
+              <span class="menu-card__badge">ご褒美ケア</span>
+              <div class="menu-card__head">
+                <h3 class="menu-card__name">毛穴洗浄 × 高保湿ツヤ肌フェイシャル</h3>
+                <span class="menu-card__price">¥9,900</span>
+              </div>
+              <div class="menu-card__meta">施術時間：約60分 / デコルテケア付</div>
+              <p class="menu-card__desc">くすみや乾燥が気になるお肌に。微細ミストと美容液導入でみずみずしい透明感へ。</p>
+            </article>
+
+            <article class="menu-card">
+              <div class="menu-card__head">
+                <h3 class="menu-card__name">極上ドライヘッドスパ（単品・追加OK）</h3>
+                <span class="menu-card__price">¥4,400</span>
+              </div>
+              <div class="menu-card__meta">施術時間：約30分</div>
+              <p class="menu-card__desc">眼精疲労や首・肩のこりをじんわり解きほぐすリラクゼーションメニューです。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- First-time Campaign -->
+    <section class="section section--navy">
+      <div class="container">
+        <div class="campaign-box">
+          <div>
+            <span class="campaign-box__tag">FIRST VISIT SPECIAL</span>
+            <h2 class="campaign-box__title">ご新規さま限定・全メニュー 20% OFF ＋ 他店オフ無料</h2>
+            <p class="campaign-box__desc">
+              まずは一度、完全個室の心地よさと仕上がりの持ちをご体感ください。ネイルとまつ毛の同時施術も承ります。
+            </p>
+          </div>
+          <a href="#reserve" class="btn btn--pink">初回特典で予約する →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reserve & Access -->
+    <section class="section" id="reserve">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Reserve &amp; Access</span>
+          <h2 class="section-title">ご予約・サロン情報</h2>
+        </div>
+
+        <div class="reserve-grid">
+          <div class="card-box">
+            <form id="salon-form">
+              <div class="form-group">
+                <label class="form-label" for="salon-name">お名前<span class="form-req">必須</span></label>
+                <input id="salon-name" type="text" class="form-control" placeholder="例）佐藤 美咲" required />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="salon-email">メールアドレス<span class="form-req">必須</span></label>
+                <input id="salon-email" type="email" class="form-control" placeholder="example@mail.com" required />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="salon-menu">ご希望のメニュー<span class="form-req">必須</span></label>
+                <select id="salon-menu" class="form-control" required>
+                  <option value="nail">【初回20%OFF】美フォルム・ワンカラーネイル</option>
+                  <option value="eyelash">【初回20%OFF】次世代まつ毛パーマ</option>
+                  <option value="facial">【初回20%OFF】毛穴洗浄×ツヤ肌フェイシャル</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="salon-date">ご希望の日時</label>
+                <input id="salon-date" type="text" class="form-control" placeholder="例）金曜19:00〜 / 土曜午後" />
+              </div>
+
+              <button type="submit" class="btn btn--pink" style="width: 100%;">
+                予約リクエストを送る（デモ送信）
+              </button>
+
+              <div class="form-success" id="salon-form-success" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <aside class="card-box">
+            <h3 class="info-title">Salon ÉCLAT</h3>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>アクセス</dt>
+                <dd>JR・東京メトロ「恵比寿駅」西口より徒歩4分</dd>
+              </div>
+              <div class="info-row">
+                <dt>住所</dt>
+                <dd>東京都渋谷区恵比寿西 1-18-6 エクラ恵比寿 5F（※架空住所）</dd>
+              </div>
+              <div class="info-row">
+                <dt>営業時間</dt>
+                <dd>10:00 – 21:00（最終受付 19:30）</dd>
+              </div>
+              <div class="info-row">
+                <dt>定休日</dt>
+                <dd>不定休（完全予約制）</dd>
+              </div>
+              <div class="info-row">
+                <dt>お支払い</dt>
+                <dd>クレジットカード / 電子マネー / QR決済各種対応</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__brand">Salon ÉCLAT</div>
+      <p class="footer__sub">Private Nail ・ Eyelash ・ Facial — Ebisu</p>
+      <p class="footer__note">
+        &copy; 2026 Salon ÉCLAT. ※本サイトはWeb制作ポートフォリオ用の架空サロンデモサイトです。
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
